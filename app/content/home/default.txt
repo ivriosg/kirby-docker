@@ -1,0 +1,3 @@
+Title: Inicio
+----
+Text: ¡Plantilla base instalada! Edita este contenido en **content/home/default.txt**.

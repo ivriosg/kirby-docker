@@ -1,0 +1,13 @@
+# Kirby
+app/public/media/
+app/site/accounts/
+app/site/sessions/
+
+# Dependencias (si quieres que cada dev instale las suyas)
+app/vendor/
+
+# Sistema / IDE
+.DS_Store
+.vscode/
+.idea/
+.env
