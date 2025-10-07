@@ -1,0 +1,41 @@
+title: Landing
+options:
+  changeTemplate: true
+  changeStatus: true
+
+tabs:
+  content:
+    label: Contenido
+    fields:
+      headline:
+        label: Headline
+        type: text
+      subhead:
+        label: Subtítulo
+        type: textarea
+        size: medium
+        buttons: false
+      ctaText:
+        label: CTA Texto
+        type: text
+        width: 1/2
+      ctaLink:
+        label: CTA Link
+        type: url
+        width: 1/2
+      features:
+        label: Features
+        type: structure
+        fields:
+          title:
+            label: Título
+            type: text
+          text:
+            label: Texto
+            type: textarea
+            size: small
+      footerText:
+        label: Cierre
+        type: textarea
+        size: large
+        buttons: true

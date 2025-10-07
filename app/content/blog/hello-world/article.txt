@@ -1,0 +1,6 @@
+Title: Hola mundo
+----
+Date: 2025-10-06
+----
+Text:
+Este es mi **primer** post con Kirby.

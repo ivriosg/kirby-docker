@@ -1,3 +1,8 @@
 Title: Inicio
 ----
-Text: ¡Plantilla base instalada! Edita este contenido en **content/home/default.txt**.
+Text:
+Bienvenido 👋  
+Esta plantilla es **genérica** y está pensada para una clase de desarrollo web.  
+En el menú encontrarás secciones introductorias a **PHP** y **MySQL** con ejemplos simples.
+
+> Sugerencia: edita este texto desde el Panel para practicar el flujo de contenido.

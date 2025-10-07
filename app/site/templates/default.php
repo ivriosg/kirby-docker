@@ -1,25 +1,20 @@
-<!doctype html>
-<html lang="es">
+<?php snippet('layout', slots: true) ?>
+<article class="prose">
+  <h1><?= $page->title() ?></h1>
+  <div class="content">
+    <?= $page->text()->kirbytext() ?>
+  </div>
 
-<head>
-  <meta charset="utf-8">
-  <title><?= $page->title() ?> – <?= $site->title() ?></title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="/css/style.css" rel="stylesheet">
-</head>
-
-<body>
-  <header>
-    <h1><?= $site->title() ?></h1>
-  </header>
-
-  <main>
-    <h2><?= $page->title() ?></h2>
-    <?= isset($page->text) ? $page->text()->kirbytext() : '' ?>
-    <p>Este es contenido servido desde el back</p>
-  </main>
-
-  <script src="/js/main.js" defer></script>
-</body>
-
-</html>
+  <?php if ($page->hasChildren()): ?>
+    <hr>
+    <section class="children">
+      <h2>Secciones</h2>
+      <ul>
+        <?php foreach ($page->children()->listed() as $child): ?>
+          <li><a href="<?= $child->url() ?>"><?= $child->title() ?></a></li>
+        <?php endforeach ?>
+      </ul>
+    </section>
+  <?php endif ?>
+</article>
+<?php endsnippet() ?>

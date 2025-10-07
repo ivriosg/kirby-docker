@@ -1,21 +1,24 @@
-title: Default Page
+title: Página estándar
+options:
+  changeTemplate: true
+  changeStatus: true
 
-columns:
-  main:
-    width: 2/3
-    sections:
-      fields:
-        type: fields
-        fields:
-          text:
-            type: textarea
-            size: huge
-  sidebar:
-    width: 1/3
-    sections:
-      pages:
-        type: pages
-        template: default
-      files:
-        type: files
-
+tabs:
+  content:
+    label: Contenido
+    fields:
+      title:
+        label: Título
+        type: text
+      text:
+        label: Texto
+        type: textarea
+        size: large
+        buttons:
+          - bold
+          - italic
+          - link
+          - ul
+          - ol
+          - code
+          - hr

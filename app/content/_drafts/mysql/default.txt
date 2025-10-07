@@ -1,0 +1,37 @@
+Title: PHP básico
+
+----
+
+Text:
+
+MySQL es un sistema gestor de bases de datos relacional (RDBMS). Se accede con SQL.
+
+
+### Crear tabla
+CREATE TABLE alumnos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  email VARCHAR(120) UNIQUE,
+  creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+### Insertar y buscar
+INSERT INTO alumnos (nombre, email)
+VALUES ('Ana', 'ana@example.com');
+
+SELECT id, nombre, email
+FROM alumnos
+ORDER BY creado_en DESC;
+
+### Conexión mínima
+<?php
+$pdo = new PDO('mysql:host=localhost;dbname=mi_bd;charset=utf8mb4','usuario','password', [
+  PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+]);
+$stmt = $pdo->query('SELECT nombre, email FROM alumnos');
+$rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+----
+
+Uuid: ckcj34hk91txo7kk

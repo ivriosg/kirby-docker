@@ -1,0 +1,12 @@
+title: Blog
+options:
+  changeTemplate: false
+  changeStatus: true
+  create: article
+
+tabs:
+  content:
+    fields:
+      title:
+        label: Título
+        type: text

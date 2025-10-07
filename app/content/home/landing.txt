@@ -1,0 +1,39 @@
+Title: Landing
+
+----
+
+Headline: Tu producto en minutos
+
+----
+
+Subhead: Plantilla rápida con hero, features y CTA.
+
+----
+
+Ctatext: Empezar ahora
+
+----
+
+Ctalink: https://udem.edu.mx
+
+----
+
+Features:
+
+- 
+  Title: Rápido
+  Text: Arranca en minutos sin configurar nada.
+- 
+  Title: Ligero
+  Text: Carga rápida y estructura clara.
+- 
+  Title: Escalable
+  Text: Pasa de landing a sitio completo sin fricción.
+
+----
+
+Footertext: ¿Listo para empezar? *Kirby* te deja construir **rápido**.
+
+----
+
+Uuid: txs6rlzrqdb3mfdw

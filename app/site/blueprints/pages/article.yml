@@ -1,0 +1,22 @@
+title: Artículo
+num: date
+options:
+  changeTemplate: false
+  changeStatus: true
+
+tabs:
+  content:
+    fields:
+      title:
+        label: Título
+        type: text
+      date:
+        label: Fecha
+        type: date
+        default: today
+        width: 1/3
+      text:
+        label: Contenido
+        type: textarea
+        size: large
+        buttons: true

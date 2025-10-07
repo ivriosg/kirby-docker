@@ -1,0 +1,16 @@
+Title: PHP básico
+
+----
+
+Text:
+
+PHP es un lenguaje de **script del lado del servidor**. Con PHP puedes renderizar vistas, procesar formularios y comunicarte con bases de datos.
+
+### Hola mundo (PHP)
+```php
+<?php
+echo "Hola mundo";
+
+----
+
+Uuid: qiyaxqbzpsdjceb9

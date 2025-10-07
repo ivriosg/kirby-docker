@@ -1,0 +1,15 @@
+Title: PHP + Hola Mundo
+
+----
+
+Text:
+
+Para crear un Hola Mundo en PHP debes de realizar lo siguiente:
+
+```php
+<?php
+print('Hola mundo');
+
+----
+
+Uuid: dg16jxp7use0j2af
